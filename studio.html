@@ -102,18 +102,99 @@
             <li class="studio-designer">
               <h3 class="studio-designer__name">Raquel Martín</h3>
               <p class="studio-designer__role" data-i18n="studio-designer-role">Designer</p>
-              <a class="studio-designer__mail" href="mailto:raquel@sacochina.com">raquel@sacochina.com</a>
+              <button type="button" class="studio-designer__btn" data-designer="Raquel Martín" aria-haspopup="dialog" data-i18n="form-submit">Send Message</button>
             </li>
             <li class="studio-designer">
               <h3 class="studio-designer__name">Mariano Agustín Zulueta</h3>
               <p class="studio-designer__role" data-i18n="studio-designer-role">Designer</p>
-              <a class="studio-designer__mail" href="mailto:mariano@sacochina.com">mariano@sacochina.com</a>
+              <button type="button" class="studio-designer__btn" data-designer="Mariano Agustín Zulueta" aria-haspopup="dialog" data-i18n="form-submit">Send Message</button>
             </li>
           </ul>
         </section>
 
         <!-- Portfolio -->
         <div class="studio-portfolio reveal">
+          <div class="studio-project studio-project--book">
+            <div class="book-viewer book-viewer--white" id="book-showroom">
+              <div class="book-viewer__track">
+                <img src="img/studio/showroom-page-1.jpg" alt="Shanghai Showroom — 1 of 5" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/showroom-page-2.jpg" alt="Shanghai Showroom — 2 of 5" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/showroom-page-3.jpg" alt="Shanghai Showroom — 3 of 5" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/showroom-page-4.jpg" alt="Shanghai Showroom — 4 of 5" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/showroom-page-5.jpg" alt="Shanghai Showroom — 5 of 5" class="book-viewer__page" width="1600" height="900" loading="lazy">
+              </div>
+              <button class="book-viewer__btn book-viewer__btn--prev" aria-label="Previous page">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M12 4l-6 6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="book-viewer__btn book-viewer__btn--next" aria-label="Next page">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M8 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="book-viewer__counter"><span id="book-showroom-current">1</span> / <span id="book-showroom-total">5</span></div>
+            </div>
+            <div class="studio-project__info">
+              <h4 class="studio-project__title" data-i18n="studio-proj-showroom">Shanghai Showroom — Campaign Visuals</h4>
+            </div>
+          </div>
+          <div class="studio-project studio-project--book">
+            <div class="book-viewer book-viewer--white" id="book-fair">
+              <div class="book-viewer__track">
+                <img src="img/studio/fair-page-1.jpg" alt="Poster Campaign — 1 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/fair-page-2.jpg" alt="Poster Campaign — 2 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/fair-page-3.jpg" alt="Poster Campaign — 3 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/fair-page-4.jpg" alt="Poster Campaign — 4 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+              </div>
+              <button class="book-viewer__btn book-viewer__btn--prev" aria-label="Previous page">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M12 4l-6 6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="book-viewer__btn book-viewer__btn--next" aria-label="Next page">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M8 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="book-viewer__counter"><span id="book-fair-current">1</span> / <span id="book-fair-total">4</span></div>
+            </div>
+            <div class="studio-project__info">
+              <h4 class="studio-project__title" data-i18n="studio-proj-fair">Socks, Underwear, Slippers &amp; Tights — Poster Campaign</h4>
+            </div>
+          </div>
+          <div class="studio-project studio-project--book">
+            <div class="book-viewer book-viewer--white" id="book-beach">
+              <div class="book-viewer__track">
+                <img src="img/studio/beach-page-1.jpg" alt="Monochrome Beach — 1 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/beach-page-2.jpg" alt="Monochrome Beach — 2 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/beach-page-3.jpg" alt="Monochrome Beach — 3 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/beach-page-4.jpg" alt="Monochrome Beach — 4 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+              </div>
+              <button class="book-viewer__btn book-viewer__btn--prev" aria-label="Previous page">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M12 4l-6 6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="book-viewer__btn book-viewer__btn--next" aria-label="Next page">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M8 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="book-viewer__counter"><span id="book-beach-current">1</span> / <span id="book-beach-total">4</span></div>
+            </div>
+            <div class="studio-project__info">
+              <h4 class="studio-project__title" data-i18n="studio-proj-beach">Monochrome Beach — Visual Concept</h4>
+            </div>
+          </div>
+          <div class="studio-project studio-project--book">
+            <div class="book-viewer book-viewer--white" id="book-softrose">
+              <div class="book-viewer__track">
+                <img src="img/studio/softrose-page-1.jpg" alt="Soft Rose — 1 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/softrose-page-2.jpg" alt="Soft Rose — 2 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/softrose-page-3.jpg" alt="Soft Rose — 3 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+                <img src="img/studio/softrose-page-4.jpg" alt="Soft Rose — 4 of 4" class="book-viewer__page" width="1600" height="900" loading="lazy">
+              </div>
+              <button class="book-viewer__btn book-viewer__btn--prev" aria-label="Previous page">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M12 4l-6 6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="book-viewer__btn book-viewer__btn--next" aria-label="Next page">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M8 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="book-viewer__counter"><span id="book-softrose-current">1</span> / <span id="book-softrose-total">4</span></div>
+            </div>
+            <div class="studio-project__info">
+              <h4 class="studio-project__title" data-i18n="studio-proj-softrose">Soft Rose — Visual Concept</h4>
+            </div>
+          </div>
           <div class="studio-project studio-project--book">
             <div class="book-viewer" id="book-swim">
               <div class="book-viewer__track">
@@ -261,6 +342,31 @@
     </div>
   </div>
 
+  <!-- ===== MESSAGE TO A DESIGNER ===== -->
+  <dialog class="msg-dialog" id="msgDialog" aria-labelledby="msgTo">
+    <form class="msg-form" id="msgForm" action="https://formspree.io/f/maqlakqp" method="POST">
+      <div class="msg-form__head">
+        <h2 class="msg-form__to" id="msgTo"></h2>
+        <button type="button" class="msg-form__close" id="msgClose" aria-label="Close">&times;</button>
+      </div>
+      <input type="hidden" name="_subject" id="msgSubject" value="New message from sacochina.com">
+      <input type="hidden" name="designer" id="msgDesigner" value="">
+      <input type="text" name="_gotcha" class="msg-form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div id="msgFields">
+        <label for="msgName" data-i18n="form-label-name">Name</label>
+        <input type="text" id="msgName" name="name" required autocomplete="name">
+        <label for="msgEmail" data-i18n="form-label-email">Email</label>
+        <input type="email" id="msgEmail" name="_replyto" required autocomplete="email">
+        <label for="msgCompany" data-i18n="form-label-company">Company (optional)</label>
+        <input type="text" id="msgCompany" name="company" autocomplete="organization">
+        <label for="msgText" data-i18n="form-label-message">Message</label>
+        <textarea id="msgText" name="message" rows="5" required></textarea>
+        <button type="submit" class="studio-designer__btn" id="msgSend" data-i18n="form-submit">Send Message</button>
+      </div>
+      <p class="msg-form__status" id="msgStatus" role="status"></p>
+    </form>
+  </dialog>
+
   <script src="main.js"></script>
   <script>
   (function() {
@@ -297,5 +403,46 @@
   })();
   </script>
   <script src="i18n.js"></script>
+  <script>
+  (function() {
+    var dialog = document.getElementById('msgDialog');
+    var form = document.getElementById('msgForm');
+    var fields = document.getElementById('msgFields');
+    var send = document.getElementById('msgSend');
+    var status = document.getElementById('msgStatus');
+    function tr(key, vars) { return window.sacoI18n.t(key, vars); }
+
+    document.querySelectorAll('[data-designer]').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var name = btn.getAttribute('data-designer');
+        document.getElementById('msgTo').textContent = name;
+        document.getElementById('msgDesigner').value = name;
+        document.getElementById('msgSubject').value = 'Message for ' + name + ' - sacochina.com';
+        fields.hidden = false;
+        status.textContent = '';
+        dialog.showModal();
+        document.getElementById('msgName').focus();
+      });
+    });
+
+    document.getElementById('msgClose').addEventListener('click', function() { dialog.close(); });
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var sender = document.getElementById('msgName').value;
+      send.disabled = true;
+      status.textContent = tr('form-sending');
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+        .then(function(r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          status.textContent = tr('form-thankyou', { name: sender });
+          fields.hidden = true;
+          form.reset();
+        })
+        .catch(function() { status.textContent = tr('form-error'); })
+        .then(function() { send.disabled = false; });
+    });
+  })();
+  </script>
 </body>
 </html>
